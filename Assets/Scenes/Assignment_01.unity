@@ -234,6 +234,7 @@ MonoBehaviour:
   speed: 5
   score: 0
   targetScore: 1000
+  isGameOver: 0
 --- !u!212 &398074421
 SpriteRenderer:
   serializedVersion: 2
